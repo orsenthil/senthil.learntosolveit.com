@@ -23,12 +23,9 @@ img {
     text-align: right;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:ital,wght@0,200..800;1,200..800&display=swap');
-
-/* https://fonts.google.com/selection/embed */
-
+/* The web font is loaded by EXTRA_HEAD_DATA in conf.py. */
 body {
-    font-family: "Atkinson Hyperlegible Mono", "EB Garamond",  Georgia, "Times New Roman", Times,  sans-serif;
+    font-family: "Literata", Georgia, "Times New Roman", Times, serif;
     font-size: 2em;
     line-height: 1.42857143;
     color: #201b1b;

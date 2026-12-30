@@ -10,6 +10,7 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     env:
+      SENTHIL_LEARN_TO_SOLVE_IT_USERNAME: ${{ secrets.SENTHIL_LEARN_TO_SOLVE_IT_USERNAME }}
       SENTHIL_LEARN_TO_SOLVE_IT_TOKEN: ${{ secrets.SENTHIL_LEARN_TO_SOLVE_IT_TOKEN }}
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
@@ -51,4 +52,4 @@ jobs:
           git diff --cached --quiet || (git commit -m "Update Wikipedia cache" && git push)
 
       - name: Deploy site
-        run: cd output && npx surfer put --token "$SENTHIL_LEARN_TO_SOLVE_IT_TOKEN" --server senthil.learntosolveit.com * /
+        run: cd output && npx surfer put --server senthil.learntosolveit.com --username "$SENTHIL_LEARN_TO_SOLVE_IT_USERNAME" --password "$SENTHIL_LEARN_TO_SOLVE_IT_TOKEN" * /

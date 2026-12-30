@@ -404,9 +404,13 @@ REDIRECTIONS = []
 # in a `nikola deploy` command as you like.
 
 
-deploy_token = os.getenv('SENTHIL_LEARN_TO_SOLVE_IT_TOKEN')
-
-deploy_command = "cd output && surfer put --token " + deploy_token + "  --server senthil.learntosolveit.com * /"
+# The shell expands these variables, so the password never shows up in Nikola's log.
+# If they are unset, surfer falls back to the login saved by `surfer config`.
+deploy_command = (
+    'cd output && surfer put --server senthil.learntosolveit.com'
+    ' --username "$SENTHIL_LEARN_TO_SOLVE_IT_USERNAME"'
+    ' --password "$SENTHIL_LEARN_TO_SOLVE_IT_TOKEN" * /'
+)
 
 DEPLOY_COMMANDS = {
      'default': [ deploy_command ]
@@ -921,7 +925,11 @@ INDEX_DISPLAY_POST_COUNT = 100
 # Extra things you want in the pages HEAD tag. This will be added right
 # before </head>
 # (translatable)
-# EXTRA_HEAD_DATA = ""
+EXTRA_HEAD_DATA = """
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..700&display=swap">
+"""
 # Google Analytics or whatever else you use. Added to the bottom of <body>
 # in the default template (base.tmpl).
 # (translatable)

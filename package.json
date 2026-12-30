@@ -1,5 +1,5 @@
 {
   "dependencies": {
-    "cloudron-surfer": "^6.4.1"
+    "@cloudron/surfer": "^7.2.0"
   }
 }
