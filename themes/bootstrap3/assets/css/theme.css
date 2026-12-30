@@ -567,3 +567,80 @@ blockquote {
     .wikipedia_tooltip .wikipedia_summary { display: none; }
     .entry-content p, .entry-content li { text-align: left; }
 }
+
+/* Projects page: logo on the left, text on the right, one project after another */
+.project {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    padding: 24px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.project > img {
+    flex: 0 0 160px;
+    width: 160px;
+    height: 120px;
+    object-fit: contain;
+    object-position: center top;
+}
+
+.project-body {
+    flex: 1;
+    min-width: 0;
+}
+
+.project h2 {
+    margin: 0 0 4px;
+}
+
+.entry-content .project-body p {
+    text-align: left;
+    margin-bottom: 8px;
+}
+
+.entry-content .project-meta {
+    color: #666;
+    font-size: 14px;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.entry-content .project-tags li {
+    padding: 1px 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    color: #333;
+    font-size: 13px;
+    text-align: left;
+}
+
+@media screen and (max-width: 600px) {
+    .project { flex-direction: column; gap: 12px; }
+    .project > img { flex-basis: auto; height: 90px; width: 140px; object-position: left top; }
+}
+
+.navbar-inverse .navbar-nav > .active > a { box-shadow: none; }
+
+/* Header links sit on the right; social links are logos */
+.nav-icon {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+    vertical-align: middle;
+}
+
+@media screen and (min-width: 768px) {
+    .navbar-nav.navbar-right { margin-right: -15px; }
+    /* the second, empty right-hand list must not take up space */
+    .navbar-nav.navbar-right:empty { display: none; }
+}
+
+.entry-content .project h2 a { text-decoration: none; }
