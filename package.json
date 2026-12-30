@@ -1,5 +1,8 @@
 {
   "dependencies": {
     "@cloudron/surfer": "^7.2.0"
+  },
+  "overrides": {
+    "tar": "^8.2.1"
   }
 }
