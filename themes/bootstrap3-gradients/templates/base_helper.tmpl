@@ -108,9 +108,9 @@ lang="${lang}">
             <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css" integrity="sha384-PmY9l28YgO4JwMKbTvgaS7XNZJ30MK9FAZjjzXtlqyZCqBY6X6bXIkM++IkyinN+" crossorigin="anonymous">
             <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap-theme.min.css" integrity="sha384-jzngWsPS6op3fgRCDTESqrEJwRKck+CILhJVO5VvaAZCq8JYf8HsR/HPpBOOPZfR" crossorigin="anonymous">
             <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/baguettebox.js/1.9.1/baguetteBox.min.css" integrity="sha256-GrjD69ygFQ+lWqlAOC6LzoNUE4jKrvgkQJrtIukHAi4=" crossorigin="anonymous" />
-            <link href="/assets/css/all.css" rel="stylesheet" type="text/css">
+            <link href="/assets/css/all.css?v=${css_version}" rel="stylesheet" type="text/css">
         %else:
-            <link href="/assets/css/all-nocdn.css" rel="stylesheet" type="text/css">
+            <link href="/assets/css/all-nocdn.css?v=${css_version}" rel="stylesheet" type="text/css">
         %endif
     %else:
         %if use_cdn:

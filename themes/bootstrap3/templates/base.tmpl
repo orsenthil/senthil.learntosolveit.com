@@ -58,6 +58,29 @@ ${template_hooks['extra_head']()}
 
 <!-- End of Menubar -->
 
+% if permalink in ('/', '/index.html', '/projects/', '/projects/index.html'):
+<div class="container">
+    <p id="quote" class="site-quote" hidden></p>
+</div>
+<script>
+(function () {
+    // The quotes live in files/quotes.json; one is picked at random on each load.
+    fetch('/quotes.json')
+        .then(function (r) {
+            if (!r.ok) { throw new Error(r.status); }
+            return r.json();
+        })
+        .then(function (quotes) {
+            var q = quotes[Math.floor(Math.random() * quotes.length)];
+            var el = document.getElementById('quote');
+            el.textContent = q.quote + ' \u2014 ' + q.author;
+            el.hidden = false;
+        })
+        .catch(function () { /* no quote is better than a broken line */ });
+}());
+</script>
+% endif
+
 <div class="container" id="content" role="main">
     <div class="body-content">
         <!--Body content-->

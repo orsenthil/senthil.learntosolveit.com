@@ -644,3 +644,11 @@ blockquote {
 }
 
 .entry-content .project h2 a { text-decoration: none; }
+
+/* Quote below the header on the front page and Projects */
+.site-quote {
+    margin: 0 0 24px;
+    font-style: italic;
+    text-align: center;
+    color: #444;
+}
