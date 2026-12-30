@@ -652,3 +652,8 @@ blockquote {
     text-align: center;
     color: #444;
 }
+
+/* Keeps the dash and the name together; a very long credit can still wrap */
+.site-quote .quote-author {
+    display: inline-block;
+}

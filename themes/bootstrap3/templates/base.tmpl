@@ -73,7 +73,11 @@ ${template_hooks['extra_head']()}
         .then(function (quotes) {
             var q = quotes[Math.floor(Math.random() * quotes.length)];
             var el = document.getElementById('quote');
-            el.textContent = q.quote + ' \u2014 ' + q.author;
+            var by = document.createElement('span');
+            by.className = 'quote-author';
+            by.textContent = '\u2014 ' + q.author;
+            el.textContent = q.quote + ' ';
+            el.appendChild(by);
             el.hidden = false;
         })
         .catch(function () { /* no quote is better than a broken line */ });
