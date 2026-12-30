@@ -22,7 +22,7 @@ THEME = "bootstrap3-gradients"
 # Primary color of your theme. This will be used to customize your theme and
 # auto-generate related colors in POSTS_SECTION_COLORS. Must be a HEX value.
 
-THEME_COLOR = '#7679d4'
+THEME_COLOR = '#ffffff'
 
 POSTS = (
     ("posts/*.rst", "posts", "post.tmpl"),
