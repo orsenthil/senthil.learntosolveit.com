@@ -657,3 +657,46 @@ blockquote {
 .site-quote .quote-author {
     display: inline-block;
 }
+
+/* ---- Code blocks: Material colours (as on carbon.sh) on near-black, small and compact ---- */
+.entry-content pre,
+.entry-content pre.code,
+.entry-content .highlight pre {
+    background: #151718;
+    color: #eeffff;
+    border: 0;
+    border-radius: 8px;
+    padding: 12px;
+    font-family: "JetBrains Mono", "SFMono-Regular", Menlo, Consolas, "DejaVu Sans Mono", monospace;
+    font-size: 11px;
+    line-height: 1.45;
+    tab-size: 4;
+    text-align: left;
+    hyphens: none;
+    white-space: pre;
+    word-wrap: normal;
+    overflow-wrap: normal;
+    overflow-x: auto;
+}
+
+.entry-content pre code {
+    font: inherit;
+    color: inherit;
+    background: transparent;
+    padding: 0;
+    white-space: pre;
+    overflow-wrap: normal;
+}
+
+.entry-content .highlight,
+.entry-content div.code,
+.entry-content .codetable {
+    background: transparent;
+    border: 0;
+}
+
+/* Show -> and != as typed, and keep comments readable on black */
+.entry-content pre { font-variant-ligatures: none; margin: 14px 10px; }
+.entry-content pre .c, .entry-content pre .c1, .entry-content pre .cm,
+.entry-content pre .ch, .entry-content pre .cs, .entry-content pre .sd { color: #8299a6; }
+.entry-content .code_cell .highlight pre { padding: 12px; margin-left: 0; margin-right: 0; }

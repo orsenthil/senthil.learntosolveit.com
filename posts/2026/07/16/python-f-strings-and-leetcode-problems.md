@@ -60,7 +60,7 @@ class Codec:
         words = []
         i = 0
         while i < len(s):
-            j = I
+            j = i
             while s[j] != "#":
                 j += 1
             size = int(s[i:j])
@@ -137,8 +137,8 @@ class Solution:
 The dictionary method, `setdefault` assigns if the value is not present, or returns if the value is present.
 I am not entirely certain, but I find writing those conditions explicitly better than than using `setdefalt`
 
-Here is the [[212. Word Search II](https://leetcode.com/problems/word-search-ii/)](https://leetcode.com/problems/word-search-ii/),
-build_trie using *setdefault* method 
+Here is the [Word Search II](https://leetcode.com/problems/word-search-ii/) build_trie using *setdefault* method 
+
 ```
 def build_trie(self, words):
     trie = {}
@@ -172,8 +172,7 @@ And caching the return value from a function is such a useful feature, that
 wrapping the function with `functools.cache` gets our caching needs quickly for
 many problems.
 
-Here is the [[935. Knight Dialer](https://leetcode.com/problems/knight-dialer/)](https://leetcode.com/problems/knight-dialer/)
-using the cache against the dp call.
+Here is the  [Knight Dialer](https://leetcode.com/problems/knight-dialer/) using the cache against the dp call.
 
 ```python
 from functools import cache

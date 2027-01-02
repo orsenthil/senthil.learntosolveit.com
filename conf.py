@@ -607,7 +607,7 @@ IMAGE_FOLDERS = {'images': 'images'}
 # xcode
 # This list MAY be incomplete since pygments adds styles every now and then.
 
-CODE_COLOR_SCHEME = 'default'
+CODE_COLOR_SCHEME = 'material'
 
 # If you use 'site-reveal' theme you can select several subthemes
 # THEME_REVEAL_CONFIG_SUBTHEME = 'sky'
@@ -937,7 +937,7 @@ INDEX_DISPLAY_POST_COUNT = 100
 EXTRA_HEAD_DATA = """
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..700&display=swap">
 """
 # Google Analytics or whatever else you use. Added to the bottom of <body>
 # in the default template (base.tmpl).
